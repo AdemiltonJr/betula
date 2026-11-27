@@ -6,7 +6,7 @@ const { people } = Astro.props;
 ---
 <div class="team-portraits">
   {people.map(person => <article class="team-profile">
-    <img src={`/assets/img/${person.image}`} alt={person.name} width={person.name === 'Keila Assis' ? 716 : 560} height={person.name === 'Keila Assis' ? 716 : 560} loading="lazy" />
+    <img src={`/assets/img/${person.image}`} alt={person.name} width={person.name === 'Keila Assis' ? 716 : person.name === 'Bianca Mendes' ? 400 : 560} height={person.name === 'Keila Assis' ? 716 : person.name === 'Bianca Mendes' ? 400 : 560} loading="lazy" />
     <h3>{person.name}</h3>
     {person.bio && <p>{person.bio}</p>}
   </article>)}

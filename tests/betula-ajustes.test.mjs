@@ -12,13 +12,13 @@ test('metodo tem titulo unico, abertura e cinco blocos na mesma secao',()=>{
   assert.doesNotMatch(html, /<h2[^>]*>Nossos diferenciais<\/h2>/);
 });
 
-test('Jullyana aparece como sexta integrante com foto e somente nome',()=>{
+test('Jullyana aparece com foto, nome completo e biografia autorizada',()=>{
   const section=html.split('id="equipe"')[1].split('</section>')[0];
   const articles=[...section.matchAll(/<article\b[^>]*class="team-profile"[^>]*>([\s\S]*?)<\/article>/g)].map(m=>m[1]);
-  assert.equal(articles.length,6);
-  const jullyana=articles.find(a=>a.includes('>Jullyana</h3>'));
+  assert.equal(articles.length,7);
+  const jullyana=articles.find(a=>a.includes('>Jullyana Oliveira</h3>'));
   assert.ok(jullyana);
   assert.match(jullyana,/src="\/assets\/img\/team-jullyana\.jpg"/);
-  assert.doesNotMatch(jullyana,/<p\b/);
-  assert.equal(jullyana.replace(/<[^>]+>/g,'').trim(),'Jullyana');
+  assert.match(jullyana,/<p\b/);
+  assert.match(jullyana,/Responsável pela experiência dos candidatos/);
 });

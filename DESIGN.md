@@ -1,4 +1,14 @@
-# Revisão vigente — 16/09/2026
+# Revisão vigente — 27/11/2026: visual anterior, textos atualizados
+
+O Ademilton escolheu retomar a apresentação de https://betula-seven.vercel.app (main8ce09f8), anterior às alternativas de18/11. Preservar hero em duas colunas com bosque, logo, paleta, fontes, retratos circulares na grade existente, etapas, clientes, depoimentos e contatos. Não importar composição orgânica, trilho de equipe, sticky de diferenciais nem sanfonas das alternativas.
+
+A branch `jose/betula-textos-equipe-20261127` reutiliza o patch literal de17/11 preservado em `jose/texto-luciana-depoimentos` (36440de), pois já aplica esses textos sobre esse mesmo visual; não parte da alternativa mais recente. Sete perfis completos: cinco anteriores, Jullyana Oliveira (foto existente + nome/biografia recebidos27/11) e Bianca Mendes (foto+nome/biografia recebidos27/11). Textos sem cortes, reescrita ou cargos novos. Grade mantém retratos220px; uma coluna em celular para leitura das biografias, sem caixas, botões ou novos efeitos.
+
+Fixtures: `tests/fixtures/2026-11-17-texto-novo-luciana.md` e `tests/fixtures/2026-11-27-equipe.md`. Fonte da foto Bianca: anexo enviado pelo Ademilton, preservado em `../betula-pedidos/materiais/2026-11-27/`; 400×400, sem retoque ou geração. Foto Jullyana preexistente e autorizada em18/11. Apenas prévia separada; nenhuma publicação oficial autorizada nesta etapa.
+
+---
+
+# Revisão anterior — 16/09/2026
 
 Preservar a paleta institucional da revisão de 11/09. Faixas pêssego ocupam toda a largura, com conteúdo alinhado ao container. Quem somos centralizado sobre o fundo original de troncos; Como fazemos em verde, compacto e centralizado. Fotografias reais de Luciana e Vanessa na abertura, sem molduras decorativas. Equipe com cinco retratos, incluindo Keila; Jullyana aguarda material. Biografias e textos longos mantêm alinhamento de leitura. Logos originais e interações preservados.
 
