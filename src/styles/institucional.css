@@ -38,7 +38,7 @@
   .institutional-differences { padding: 0 0 75px; }
   .institutional-differences ul.container { margin: 0 auto; padding: 40px 0 0; }
   .institutional-team .section-space { padding-block: 45px 80px; }
-  .team-intro { max-width: 650px; text-align: center; margin: 0 auto 40px; color: var(--muted); }
+  .team-intro { max-width: 650px; text-align: center; margin: 0 auto 40px; color: var(--muted); font-weight: 500; }
   .team-intro p + p { margin-top: 18px; }
   .institutional-team .team-caption { width: 100%; max-width: 900px; margin-top: 20px; }
   .contact-audiences { display: grid; grid-template-columns: 1fr 1fr; max-width: 780px; margin: 40px auto 0; gap: 25px; position: relative; }
