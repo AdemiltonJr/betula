@@ -1,4 +1,8 @@
-# Ajuste vigente — hero apenas no celular — 01/12/2026 às17h03
+# Ajuste vigente — imagem centralizada sem fade no celular — 01/12/2026 às17h11
+
+Orientação posterior do Ademilton substitui o fade no topo: em até600px, foto centralizada de ponta a ponta, sem faixa branca assimétrica e sem fade em nenhuma borda. Object-position:center, mesma altura/posição vertical; largura compensa igualmente as margens do container(40px,32px até350), sem100vw e sem overflow. Coluna móvelminmax(0,1fr) evita crescimento intrínseco do grid. Desktop/tablet>600, textos, demais espaçamentos e seções intactos. QA7larguras comprova imagemx0/larguradaáreavisível, máscara none no celular e geometriatexto/desktop inalterada.35testesPASS. Só prévia, oficial intocado.
+
+# Histórico — hero apenas no celular, fade no topo superado — 01/12/2026 às17h03
 
 A pedido do Ademilton, em telas até600px a foto do hero não tem mais fade à esquerda: usa uma transição suave somente no topo (opaca a partir de22% da altura), sem fade inferior nem lateral. Mesmo arquivo, enquadramento, dimensões, textos e espaçamentos. Em601px/tablet e desktop, máscara horizontal anterior preservada. QA antes/depois em7larguras confirmou geometria idêntica de hero/foto/título/CTA/equipe/contato e texto inalterado;35testes passam. LogoQuintal/bioGeorgia/avaliações completas/pares da equipe permanecem concluídos. Só prévia; oficial intocado.
 

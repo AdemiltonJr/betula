@@ -52,7 +52,7 @@
   }
   @media (max-width: 350px) {
     .institutional-hero > .hero-location, .institutional-hero > .hero-split, .institutional-hero > .hero-bottom { width: calc(100% - 32px); }
-    .hero-landscape { width: calc(100% + 16px); }
+    .institutional-hero .hero-landscape { width: calc(100% + 32px); }
     .hero-actions .button { padding-inline: 12px; gap: 12px; font-size: 13px; }
   }
   .institutional-about { background: linear-gradient(rgb(255 255 255 / .5), rgb(255 255 255 / .5)), url('/assets/img/bg-depoimentos.jpg') center / cover no-repeat; background-color: white; border-top: 24px solid var(--sand); }
@@ -106,7 +106,9 @@
     .institutional-team .section-space { padding-block: 56px 72px; }
     .team-intro { margin-bottom: 48px; }
 
-    .hero-landscape { width: calc(100% + min(20px, 5vw)); mask-image: linear-gradient(to bottom, transparent, black 22%); }
+    .hero-split { grid-template-columns: minmax(0, 1fr); }
+    .hero-landscape { width: calc(100% + 40px); max-width: none; min-width: 0; justify-self: center; mask-image: none; }
+    .hero-landscape img { object-position: center; }
     .contact-audiences { grid-template-columns: 1fr; gap: 8px; }
     .contact-audiences a { font-size: 17px; }
   }
