@@ -30,7 +30,7 @@ const groups = [
             <blockquote class="review-body" data-review-body>{review.paragraphs.map(paragraph => <p>{reviewSegments(paragraph).map(part => part.emphasized ? <strong>{part.text}</strong> : part.text)}</p>)}</blockquote>
           </div>
           <div class="review-author"><span class="review-initials" aria-hidden="true">{review.name.split(' ').map(word => word[0]).filter((_, i, a) => i === 0 || i === a.length - 1).join('')}</span><div><h3 id={`author-${group.id}-${index}`}>{review.name}</h3><span>{review.role}</span></div></div>
-          <div class="review-actions"><a href={review.url} target="_blank" rel="noopener noreferrer">{review.sourceLabel} ↗</a></div>
+          {group.id === 'candidates' && <div class="review-actions"><a href={review.url} target="_blank" rel="noopener noreferrer">{review.sourceLabel} ↗</a></div>}
         </article>)}
       </div>)}
     </div>

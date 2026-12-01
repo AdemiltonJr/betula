@@ -7,4 +7,5 @@ test('remove somente a legenda de origem abaixo das abas, sem referência JS ór
  assert.match(component,/data-review-tab/);
  assert.match(component,/data-review-body/);
  assert.match(component,/review\.sourceLabel/);
+ assert.ok(component.includes("group.id === 'candidates' && <div class=\"review-actions\""),'O link externo fica somente nos relatos de candidatos');
 });
