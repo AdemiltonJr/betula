@@ -1,4 +1,10 @@
-# Estado vigente — biografia e avaliações completas; logo do novo cliente pendente — 01/12/2026
+# Estado vigente — logo fornecida vinculada, quatro itens implementados — 01/12/2026 às16h40
+
+O Ademilton informou que o Claude Code baixou a logo e forneceu `public/assets/img/cli-quintal-das-borboletas.png`. Arquivo conferido visualmente e ligado diretamente à entrada única Quintal das Borboletas na lista de clientes. PNG500×500 e bytes preservados, sem recorte, geração, filtro ou recoloração. Para leitura da marca quadrada, somente seu slot tem104px de altura no desktop e96px no móvel; demais logos mantêm dimensões, alinhadas verticalmente ao centro. Carrossel/pausa/teclado e cópia decorativa aria-hidden preservados. TesteTODO removido e referência atualizada para o nome EXATO fornecido;34/34PASS, semTODO ou skip. Bloqueio anterior encerrado, não pedir arquivo novamente.
+
+Bio nova da Georgia, seis avaliações/21parágrafos completos sem botão ou caixa interna e paresGeorgia/Bianca eKeila/Jullyana reconferidos em QA final; círculos/center/hero/respiro preservados. Quatro itens implementados para apresentação; revisão independente final solicitada. Não equivale a publicação oficial, que continua não autorizada.
+
+# Histórico — biografia e avaliações completas; logo então pendente — 01/12/2026
 
 Instrução direta do Ademilton supera os resumos anteriores: a bio de Georgia foi recebida literalmente e aplicada, incluindo Assessment, avaliação de competências e identificação de potencial. As seis avaliações existentes em candidate-reviews/client-reviews agora exibem os21parágrafos integrais, sem botão Ler avaliação completa, sem trecho curto e sem caixa interna de rolagem. Mantidos texto literal, autoria, fontes, abas/setas e fundo/degradê. Corpo18–20px em fluxo natural; semJavaScript todos os relatos completos continuam acessíveis. Não há necessidade de material novo para bio/avaliações e essas pendências anteriores estão encerradas nesta prévia.
 

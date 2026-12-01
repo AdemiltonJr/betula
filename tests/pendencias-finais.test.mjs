@@ -24,11 +24,11 @@ test('todas as avaliacoes usam paragraphs integrais no corpo, sem expansor nem r
  }
  assert.doesNotMatch(section,/data-review-excerpt|data-review-toggle|data-review-complete|Ler avaliação completa/);
 });
-test('Quintal das Borboletas e incluido uma vez na lista com arquivo original local', {todo: 'BLOQUEADO: servidor oficial encerra downloads; aguarda arquivo original solicitado ao dono. Nao declarar entrega integral.'},async()=>{
+test('Quintal das Borboletas e incluido uma vez na lista com arquivo fornecido local',async()=>{
  assert.equal(clients.filter(c=>c[1]==='Quintal das Borboletas').length,1);
- assert.equal(clients.find(c=>c[1]==='Quintal das Borboletas')[0],'cli-quintal-borboletas.webp');
- assert.match(html,/src="\/assets\/img\/cli-quintal-borboletas.webp" alt="Quintal das Borboletas"/);
- const b=await readFile(new URL('../public/assets/img/cli-quintal-borboletas.webp',import.meta.url));assert.ok(b.length>100);
+ assert.equal(clients.find(c=>c[1]==='Quintal das Borboletas')[0],'cli-quintal-das-borboletas.png');
+ assert.match(html,/src="\/assets\/img\/cli-quintal-das-borboletas.png" alt="Quintal das Borboletas"/);
+ const b=await readFile(new URL('../public/assets/img/cli-quintal-das-borboletas.png',import.meta.url));assert.ok(b.length>100);
 });
 test('equipe mantem pares Georgia/Bianca e Keila/Jullyana na ordem de leitura desktop',()=>{
  assert.deepEqual(team.slice(3,5).map(p=>p.name),['Georgia Frattini','Bianca Mendes']);

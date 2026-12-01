@@ -117,7 +117,7 @@ export const clients = [
   ['cli-tso.png', 'TSO'],
   ['cli-waldorf-acalanto.png', 'Escola Waldorf Acalanto'],
   ['cli-wgk.png', 'WGK'],
-  ['', 'Quintal das Borboletas'], // Inclusão autorizada; logo oficial pendente do arquivo, sem substituto inventado.
+  ['cli-quintal-das-borboletas.png', 'Quintal das Borboletas'],
 ] as const;
 
 export const testimonials = [

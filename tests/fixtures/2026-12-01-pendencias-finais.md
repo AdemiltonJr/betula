@@ -11,3 +11,6 @@ Quintal das Borboletas — https://quintaldasborboletas.com.br/ . Incluir logo o
 
 ## Equipe
 Bianca ao lado da Georgia e Keila ao lado da Jullyana. Manter sete perfis, círculos, biografias centralizadas e grade2–3–2 já vigente. Não publicar no site oficial.
+
+## Complemento do Adm — logo recebida
+Arquivo fornecido: `public/assets/img/cli-quintal-das-borboletas.png`. Ligar esse arquivo exato à lista de clientes, preservar cores e bytes. O bloqueio de download anterior está superado. Rodar revisão independente e entregar link final de teste, mantendo oficial intocado.
