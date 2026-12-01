@@ -1,0 +1,52 @@
+---
+import DifferenceDrawing from './DifferenceDrawing.astro';
+const differences = [
+  { kind: 'alignment', title: 'Atendimento personalizado', text: 'Compreendemos as particularidades de cada empresa, considerando a cultura organizacional, o perfil da vaga e as expectativas da contratação.' },
+  { kind: 'range', title: 'Versatilidade na atuação', text: 'Atendemos empresas de diferentes portes e segmentos, conduzindo processos seletivos para posições operacionais, administrativas, técnicas, especializadas, gerenciais, executivas e de diretoria.' },
+  { kind: 'attraction', title: 'Busca e atração de profissionais', text: 'Utilizamos diferentes canais de divulgação, pesquisa e hunting para identificar, localizar e atrair profissionais alinhados às oportunidades.' },
+  { kind: 'assessment', title: 'Critério na avaliação', text: 'Realizamos entrevistas e avaliações que consideram a trajetória profissional, as competências técnicas, os aspectos comportamentais e as motivações dos candidatos. Apresentamos relatórios e pareceres que subsidiam a tomada de decisão.' },
+  { kind: 'partnership', title: 'Parceria e acompanhamento', text: 'Mantemos proximidade com clientes e candidatos durante o processo seletivo e acompanhamos a contratação, conforme as condições estabelecidas.' },
+] as const;
+---
+<section class="illustrated-differences" id="como-fazemos" aria-labelledby="values-title">
+  <div class="institutional-values">
+    <div class="section-space">
+      <h2 id="values-title">Como trabalhamos e nossos diferenciais</h2>
+      <p class="values-description">Cada empresa tem necessidades específicas de contratação. Por isso, estruturamos nossos processos de Recrutamento e Seleção de acordo com cada demanda, considerando o contexto da organização, o perfil da posição e a dinâmica do mercado.</p>
+    </div>
+  </div>
+  <ul id="diferenciais" class="difference-bands">
+    {differences.map(item => <li class="difference-band" data-difference-row>
+      <div class="container difference-row">
+        <div class="difference-drawing"><DifferenceDrawing kind={item.kind} /></div>
+        <div class="difference-copy"><h3>{item.title}</h3><p>{item.text}</p></div>
+      </div>
+    </li>)}
+  </ul>
+</section>
+<style>
+  .illustrated-differences { background: var(--paper); }
+  .difference-bands { list-style: none; margin: 0; padding: 0; }
+  .difference-band { background: var(--paper); }
+  .difference-band:nth-child(even) { background: color-mix(in srgb, var(--sand) 32%, var(--paper)); }
+  .difference-row { display: grid; grid-template-columns: minmax(160px, .48fr) minmax(0, 1fr); align-items: center; column-gap: clamp(32px, 5vw, 72px); padding-block: 36px; }
+  .difference-drawing { width: min(100%, 272px); justify-self: center; }
+  .difference-copy { max-width: 64ch; }
+  .difference-copy h3 { margin: 0; padding: 0; color: var(--teal); font: 500 clamp(25px, 2.2vw, 30px)/1.2 var(--title); letter-spacing: -.025em; text-wrap: balance; }
+  .difference-copy p { margin: 14px 0 0; color: var(--ink); font: 400 18px/1.65 var(--body); text-wrap: pretty; }
+  @media (max-width: 1000px) and (min-width: 701px) {
+    .difference-row { grid-template-columns: 180px minmax(0, 1fr); column-gap: 36px; }
+  }
+  @media (max-width: 700px) {
+    .difference-row { grid-template-columns: 104px minmax(0, 1fr); gap: 16px 20px; padding-block: 30px; }
+    .difference-drawing { grid-column: 1; grid-row: 1; width: 104px; }
+    .difference-copy { display: contents; }
+    .difference-copy h3 { grid-column: 2; grid-row: 1; align-self: center; font-size: 26px; }
+    .difference-copy p { grid-column: 1 / -1; grid-row: 2; margin: 0; }
+  }
+  @media (max-width: 350px) {
+    .difference-row { grid-template-columns: 88px minmax(0, 1fr); column-gap: 16px; }
+    .difference-drawing { width: 88px; }
+    .difference-copy h3 { font-size: 24px; }
+  }
+</style>

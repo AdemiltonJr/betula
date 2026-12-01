@@ -1,0 +1,61 @@
+---
+interface Props { kind: 'alignment' | 'range' | 'attraction' | 'assessment' | 'partnership' }
+const {kind} = Astro.props;
+---
+<svg viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" data-difference-drawing>
+  {kind === 'alignment' && <g>
+    <path d="M72 91C52 55 74 24 113 27C147 25 163 47 160 76C160 107 133 126 104 119C88 117 79 106 72 91Z" fill="var(--sand)" fill-opacity=".72" />
+    <path d="M160 76C172 38 209 36 234 63C263 90 248 122 222 135C194 148 161 125 158 101" fill="var(--teal)" fill-opacity=".08" />
+    <path d="M107 121C93 151 110 181 146 181C180 184 204 160 196 132" fill="var(--sand)" fill-opacity=".38" />
+    <path d="M72 91C52 55 74 24 113 27C147 25 163 47 160 76M160 76C172 38 209 36 234 63C263 90 248 122 222 135M222 135C218 172 183 192 155 177M155 177C123 192 87 171 96 138M96 138C76 135 59 114 72 91" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M106 68L155 58L203 81L198 137L147 148L108 126Z" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M128 91L163 84M127 103L179 94M127 115L163 109" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M184 120L189 124L199 111" stroke="var(--teal)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M54 144L69 139M239 34L246 22M260 156L272 160" stroke="var(--teal)" stroke-opacity=".38" stroke-width="2" stroke-linecap="round" />
+  </g>}
+  {kind === 'range' && <g>
+    <path d="M51 61L116 30L168 145L103 176Z" fill="var(--sand)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M104 27L178 18L195 155L121 164Z" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M165 27L239 37L222 174L149 164Z" fill="var(--sand)" fill-opacity=".55" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M216 53L280 86L224 193L160 160Z" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M72 79L103 65M78 92L110 77M85 106L115 92M120 59L160 54M122 73L163 68M125 88L153 85M182 61L221 66M180 76L217 81M178 91L205 94M224 88L257 106M216 101L249 119M209 114L232 126" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M128 150C137 139 157 136 172 144C183 149 185 157 179 164C169 175 146 177 131 166C125 162 124 156 128 150Z" fill="var(--teal)" />
+    <path d="M140 155L151 161L169 149" stroke="var(--paper)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>}
+  {kind === 'attraction' && <g>
+    <path d="M24 28H81V68H24Z" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M35 41H69M35 52H58" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M23 109C23 98 32 91 44 91H66C79 91 88 100 88 111C88 122 79 129 65 129H46L31 140V126C26 122 23 116 23 109Z" fill="var(--sand)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M43 166L71 157M43 166L68 185M71 157L92 174M68 185L92 174" stroke="var(--teal)" stroke-width="2.2" />
+    <circle cx="43" cy="166" r="5" fill="var(--teal)" /><circle cx="71" cy="157" r="5" fill="var(--sand)" stroke="var(--teal)" stroke-width="2" /><circle cx="68" cy="185" r="5" fill="var(--sand)" stroke="var(--teal)" stroke-width="2" /><circle cx="92" cy="174" r="5" fill="var(--teal)" />
+    <path d="M89 47C129 47 111 99 155 100M97 110C118 110 125 100 155 100M103 173C137 173 121 100 155 100M155 100H189M180 92L190 100L180 108" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M200 45L271 54L281 159L207 151Z" fill="var(--sand)" fill-opacity=".62" />
+    <path d="M195 39H268V148H195Z" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <circle cx="231" cy="66" r="10" fill="var(--sand)" stroke="var(--teal)" stroke-width="2" />
+    <path d="M214 94C214 76 248 76 248 94M210 111H252M210 124H241" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+  </g>}
+  {kind === 'assessment' && <g>
+    <path d="M72 37L224 22L238 170L87 184Z" fill="var(--sand)" fill-opacity=".68" />
+    <path d="M83 25H235V172H83Z" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M110 19H171V38H110Z" fill="var(--sand)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M101 61L106 66L115 55M101 88L106 93L115 82M101 115L106 120L115 109M101 142L106 147L115 136" stroke="var(--teal)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M128 61H207M128 88H192M128 115H207M128 142H187" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M246 68L260 75L222 149L206 160L207 140Z" fill="var(--sand)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M207 140L222 149M241 80L253 86M206 160L214 155" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M49 85L59 78M50 101H63M53 119L63 123" stroke="var(--teal)" stroke-opacity=".4" stroke-width="2" stroke-linecap="round" />
+  </g>}
+  {kind === 'partnership' && <g>
+    <path d="M40 43H110V123H40Z" fill="var(--paper)" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <path d="M52 59H97M52 72H84M52 85H95" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M216 45H280V133H216Z" fill="var(--sand)" fill-opacity=".6" stroke="var(--teal)" stroke-width="2.2" stroke-linejoin="round" />
+    <circle cx="248" cy="68" r="9" fill="var(--paper)" stroke="var(--teal)" stroke-width="2" />
+    <path d="M232 96C232 80 265 80 265 96M231 112H265" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M111 73C132 29 189 29 215 73M127 70L111 73L111 57M216 103C191 145 140 143 112 107M199 108L216 103L216 120" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M77 130C84 166 121 181 161 165C202 149 227 174 278 164" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="110" cy="162" r="5" fill="var(--sand)" stroke="var(--teal)" stroke-width="2" /><circle cx="174" cy="162" r="5" fill="var(--sand)" stroke="var(--teal)" stroke-width="2" /><circle cx="244" cy="167" r="5" fill="var(--sand)" stroke="var(--teal)" stroke-width="2" />
+    <path d="M270 158L279 164L271 173" stroke="var(--teal)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>}
+</svg>
+<style>
+  svg { display: block; width: 100%; height: auto; }
+</style>

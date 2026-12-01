@@ -1,3 +1,9 @@
+# Alternativa dos diferenciais — 01/12/2026
+
+Somente na branch `jose/betula-diferenciais-ilustrados-20261201`, a partir de396fea8. Referência `jose/betula-textos-equipe-20261127`, prévia9ffl6zwqh e tag `arquivo/betula-referencia-diferenciais-20261201` preservadas; alternativa não substitui escolha anterior nem autoriza produção.
+
+Cinco faixas abertas com mesmo peso de título, texto literal completo e desenhos SVG autorais específicos das práticas. Branco/areia32% alternados; verde, Manrope e SourceSans existentes. Desktop desenho272px à esquerda e título sobre texto à direita; celular desenho104px(88até350) junto do título, corpo18px abaixo em largura útil. Sem controles, rolagem interna, efeitos de entrada ou novos dados. Altura determinada pelo conteúdo, não por telas fixas. Abertura verde e demais áreas mantidas. Fontes dos SVG: autoria vetorial nesta alternativa, sem raster, pessoas reais inventadas ou ícones baixados. Contrato e referência em `docs/diferenciais-alternativa.md`. QA8larguras/37testes; revisão independente solicitada antes da entrega final.
+
 # Ajuste vigente — imagem centralizada sem fade no celular — 01/12/2026 às17h11
 
 Orientação posterior do Ademilton substitui o fade no topo: em até600px, foto centralizada de ponta a ponta, sem faixa branca assimétrica e sem fade em nenhuma borda. Object-position:center, mesma altura/posição vertical; largura compensa igualmente as margens do container(40px,32px até350), sem100vw e sem overflow. Coluna móvelminmax(0,1fr) evita crescimento intrínseco do grid. Desktop/tablet>600, textos, demais espaçamentos e seções intactos. QA7larguras comprova imagemx0/larguradaáreavisível, máscara none no celular e geometriatexto/desktop inalterada.35testesPASS. Só prévia, oficial intocado.
