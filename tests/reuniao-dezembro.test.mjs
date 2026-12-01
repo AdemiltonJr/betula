@@ -27,8 +27,9 @@ test('reuniao 01dez: canais de empresas e candidatos aparecem apenas no rodape',
 test('reuniao 01dez: Bianca assume segunda linha e Keila desce, sem alterar biografias', () => {
   assert.deepEqual(team.map(p => p.name), ['Luciana Alvim','Vanessa Luiz','Elaine Souza','Georgia Frattini','Bianca Mendes','Keila Assis','Jullyana Oliveira']);
 });
-test('reuniao 01dez: depoimentos usam trechos literais visiveis sem ler completo', () => {
+test('correcao direta posterior: depoimentos usam paragraphs integrais sem ler completo', () => {
   const section = html.split('id="depoimentos"')[1].split('</section>')[0];
   assert.doesNotMatch(section, /data-review-toggle|data-review-complete|Ler avaliação completa/);
-  assert.equal((section.match(/data-review-excerpt/g) ?? []).length, 6);
+  assert.equal((section.match(/data-review-body/g) ?? []).length, 6);
+  assert.doesNotMatch(section, /data-review-excerpt/);
 });

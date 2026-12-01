@@ -8,9 +8,11 @@ const text = html.replace(/<[^>]+>/g, ' ').replace(/&#39;|&#x27;/g, "'").replace
 // O dono autorizou resumir a abertura em 01/12; demais textos seguem literais.
 const approved = source.slice(source.indexOf('## Como trabalhamos')).split('**Jullyana**')[0]
   .split('\n').map(line => line.replace(/^## /, '').replaceAll('**', '').trim()).filter(Boolean);
+const oldGeorgia = source.split('**Georgia Frattini**\n')[1].split('\n')[0];
 
 test('preserva literalmente os textos da Luciana fora da abertura resumida por autorizacao', () => {
-  for (const line of approved) assert.ok(text.includes(line), `Texto aprovado ausente: ${line}`);
+  // Somente a bio antiga de Georgia foi substituída por nova fonte literal em pendencias-finais.test.
+  for (const line of approved.filter(line => line !== oldGeorgia)) assert.ok(text.includes(line), `Texto aprovado ausente: ${line}`);
 });
 
 test('preserva as cinco biografias e inclui as duas novas integrantes autorizadas', () => {

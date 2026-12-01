@@ -27,8 +27,7 @@ const groups = [
         {group.reviews.map((review, index) => <article class="candidate-review" data-review aria-labelledby={`author-${group.id}-${index}`}>
           <span class="review-quotation" aria-hidden="true">“</span>
           <div class="review-reading" id={`reading-${group.id}-${index}`}>
-            <blockquote class="review-excerpt" data-review-excerpt>{reviewSegments(review.excerpt).map(part => part.emphasized ? <strong>{part.text}</strong> : part.text)}</blockquote>
-
+            <blockquote class="review-body" data-review-body>{review.paragraphs.map(paragraph => <p>{reviewSegments(paragraph).map(part => part.emphasized ? <strong>{part.text}</strong> : part.text)}</p>)}</blockquote>
           </div>
           <div class="review-author"><span class="review-initials" aria-hidden="true">{review.name.split(' ').map(word => word[0]).filter((_, i, a) => i === 0 || i === a.length - 1).join('')}</span><div><h3 id={`author-${group.id}-${index}`}>{review.name}</h3><span>{review.role}</span></div></div>
           <div class="review-actions"><a href={review.url} target="_blank" rel="noopener noreferrer">{review.sourceLabel} ↗</a></div>
@@ -58,22 +57,14 @@ const groups = [
   .candidate-review + .candidate-review { margin-top: 48px; }
   [data-enhanced] .candidate-review { margin-top: 0; }
   .review-quotation { display: block; color: var(--teal); font: 110px/.8 Georgia, serif; height: 65px; }
-  .review-excerpt { margin: 0; font: 450 clamp(24px, 2.55vw, 37px)/1.42 var(--title); letter-spacing: -.035em; min-height: 215px; }
+  .review-body { margin: 0; font: 400 clamp(18px, 1.4vw, 20px)/1.65 var(--body); color: var(--ink); }
+  .review-body p + p { margin-top: 18px; }
   .candidate-review strong { color: var(--teal); font-weight: 650; }
   .review-author { display: flex; align-items: center; gap: 15px; margin-block: 30px; }
   .review-initials { display: grid; place-items: center; width: 46px; height: 46px; flex-shrink: 0; border-radius: 50%; background: var(--teal); color: var(--paper); font-size: 14px; }
   .review-author h3 { font-size: 17px; font-weight: 600; letter-spacing: -.025em; }
   .review-author div > span { font-size: 13px; color: var(--muted); }
-  .review-full { border-top: 1px solid #c5c5b7; }
-  .review-full summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 56px; font-size: 15px; }
-  .review-full summary::-webkit-details-marker { display: none; }
-  .review-plus { font-size: 24px; color: var(--teal); }
-  .read-less, [open] .read-more { display: none; }
-  [open] .read-less { display: inline; }
-  [open] .review-plus { transform: rotate(45deg); }
-  .review-full blockquote { margin: 12px 0 24px; font-size: 17px; line-height: 1.65; color: var(--ink); }
-  .review-full blockquote p + p { margin-top: 15px; }
-  .review-full a { display: inline-flex; gap: 15px; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; padding-block: 10px; }
+
   @media (max-width: 900px) {
     .reviews-layout { gap: 40px; grid-template-columns: 1fr; }
     .reviews-intro { padding-bottom: 28px; }
@@ -82,7 +73,7 @@ const groups = [
     .reviews-intro h2 { grid-row: span 2; }
     .reviews-intro > p, .review-category, .review-controls { margin-top: 0; }
     .review-controls { grid-column: 2; }
-    .review-excerpt { min-height: 0; }
+
   }
   @media (max-width: 600px) {
     .reviews-intro { display: block; }
@@ -92,7 +83,7 @@ const groups = [
     .review-category { margin-top: 26px; }
     .review-controls { margin-top: 24px; }
     .reviews-layout { gap: 30px; }
-    .review-excerpt { font-size: 25px; }
+
   }
 
   .review-brand { white-space: nowrap; }
@@ -106,9 +97,7 @@ const groups = [
   [data-enhanced] .review-fallback-title { display: none; }
   [data-enhanced] .review-reading { height: auto; overflow: visible; }
   .review-reading:focus-visible { outline: 2px solid var(--teal); outline-offset: 5px; }
-  .review-excerpt { min-height: 0; font-size: clamp(24px, 2.2vw, 32px); }
-  .review-complete { margin: 0; font: 18px/1.65 var(--body); color: var(--ink); }
-  .review-complete p + p { margin-top: 18px; }
+
   .review-author { min-height: 68px; }
   .review-actions { border-top: 1px solid var(--line); padding-top: 16px; display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
   .review-actions button, .review-actions a { font: 14px/1.5 var(--body); color: var(--teal); }
@@ -117,7 +106,7 @@ const groups = [
   @media (max-width: 900px) { .review-tabs, .reviews-intro .review-source { grid-column: 2; } }
   @media (max-width: 600px) {
     [data-enhanced] .review-reading { height: auto; }
-    .review-complete { font-size: 17px; }
+
     .review-actions { flex-direction: column; align-items: flex-start; }
     .review-actions a { margin-left: 0; }
   }

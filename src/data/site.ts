@@ -117,6 +117,7 @@ export const clients = [
   ['cli-tso.png', 'TSO'],
   ['cli-waldorf-acalanto.png', 'Escola Waldorf Acalanto'],
   ['cli-wgk.png', 'WGK'],
+  ['', 'Quintal das Borboletas'], // Inclusão autorizada; logo oficial pendente do arquivo, sem substituto inventado.
 ] as const;
 
 export const testimonials = [
@@ -163,7 +164,7 @@ export const team = [
     image: 'team-georgia-frattini.jpg',
     name: 'Georgia Frattini',
     role: 'Desenvolvimento de pessoas e seleção',
-    bio: 'Administradora com experiência nas áreas de Treinamento e Desenvolvimento e Recrutamento e Seleção. Especialista em processos seletivos.',
+    bio: 'Administradora com experiência nas áreas de Treinamento e Desenvolvimento, Recrutamento e Seleção e Assessment. Especialista em processos seletivos, avaliação de competências e identificação de potencial.',
   },
   {
     image: 'team-bianca-mendes.jpg',

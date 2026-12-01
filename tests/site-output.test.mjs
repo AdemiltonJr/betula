@@ -26,6 +26,7 @@ test('publica apenas a lista revisada de clientes e preserva os relatos de candi
     assert.ok(html.includes(review.url));
     assert.ok(text.includes(review.excerpt), `Trecho literal alterado ou omitido: ${review.name}`);
     for (const paragraph of review.paragraphs) {
+      assert.ok(text.includes(paragraph), `Parágrafo integral ausente: ${review.name}`);
       assert.equal(reviewSegments(paragraph).map(part => part.text).join(''), paragraph);
     }
     assert.ok(review.paragraphs.some(paragraph => paragraph.includes(review.excerpt)), `Trecho não literal: ${review.name}`);
@@ -91,6 +92,7 @@ test('separa clientes e candidatos e mantém o relato empresarial literal', () =
   for (const review of clientReviews) {
     assert.ok(text.includes(review.name));
     assert.ok(text.includes(review.excerpt));
+    for (const paragraph of review.paragraphs) assert.ok(text.includes(paragraph), `Parágrafo empresarial ausente: ${review.name}`);
     assert.ok(review.paragraphs.some(p => p.includes(review.excerpt)));
   }
 });

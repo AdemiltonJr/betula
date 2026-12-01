@@ -1,4 +1,12 @@
-# Direção vigente — hero enxuto e foto preenchendo a direita — 01/12/2026 às15h36
+# Estado vigente — biografia e avaliações completas; logo do novo cliente pendente — 01/12/2026
+
+Instrução direta do Ademilton supera os resumos anteriores: a bio de Georgia foi recebida literalmente e aplicada, incluindo Assessment, avaliação de competências e identificação de potencial. As seis avaliações existentes em candidate-reviews/client-reviews agora exibem os21parágrafos integrais, sem botão Ler avaliação completa, sem trecho curto e sem caixa interna de rolagem. Mantidos texto literal, autoria, fontes, abas/setas e fundo/degradê. Corpo18–20px em fluxo natural; semJavaScript todos os relatos completos continuam acessíveis. Não há necessidade de material novo para bio/avaliações e essas pendências anteriores estão encerradas nesta prévia.
+
+Pares da equipe já corretos e reconferidos: Georgia/Bianca na segunda linha, Keila/Jullyana na terceira, círculos/alinhamento central/grade2–3–2 preservados. Hero enxuto e demais áreas mantidos.
+
+Quintal das Borboletas incluído SOMENTE POR NOME via fallback existente. A logo oficial foi localizada no HTML do site fornecido (`/wp-content/uploads/2025/10/LOGO.webp`,500×500 evariantes), mas servidor encerra conexões/downloads/API/navegador e não há cópia no Wayback. Não foi baixada nem inventada marca, não foi usada outra logo nem recolorida. Arquivo original solicitado ao dono. **Entrega parcial: falta a logo em cores originais.** Teste de aceitação correspondente permanece TODO explícito e falha pela ausência do arquivo; não declarar todos os itens concluídos ou34PASS.33testes passam e1TODO documenta a parte bloqueada. Apenas prévia; sem publicação oficial.
+
+# Histórico — hero enxuto e foto preenchendo a direita — 01/12/2026 às15h36
 
 O Ademilton esclareceu que o degradê deve existir **somente na união horizontal da imagem com a escrita**. Foto original agora ocupa toda a altura e a borda direita do hero desktop, sem fade no topo, no fundo ou à direita. Textura de troncos mantida no branco, ligeiramente mais perceptível. No celular, foto abaixo do texto em fluxo natural, também sem fades verticais. A autorização explícita de enxugar a escrita supera a obrigação anterior de exibir os dois parágrafos longos na abertura: mantidos título e localização, com uma frase-resumo proposta — “Desde 2012, conectamos empresas a profissionais alinhados à sua cultura e às necessidades de cada posição.” — e um botão. Frase deriva dos textos anteriores; não é transcrição literal da cliente nem aprovação final editorial. Originais preservados nas fixtures históricas, não duplicados nem escondidos na página. Menus mantêm acesso a equipe/etapas; links/assinatura secundários retirados somente do hero.
 
