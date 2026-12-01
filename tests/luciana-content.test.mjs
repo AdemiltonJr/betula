@@ -5,10 +5,11 @@ import test from 'node:test';
 const html = await readFile(new URL('../dist/index.html', import.meta.url), 'utf8');
 const source = await readFile(new URL('./fixtures/2026-11-17-texto-novo-luciana.md', import.meta.url), 'utf8');
 const text = html.replace(/<[^>]+>/g, ' ').replace(/&#39;|&#x27;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ');
-const approved = source.slice(source.indexOf('Recrutamento e Seleção com estratégia')).split('**Jullyana**')[0]
+// O dono autorizou resumir a abertura em 01/12; demais textos seguem literais.
+const approved = source.slice(source.indexOf('## Como trabalhamos')).split('**Jullyana**')[0]
   .split('\n').map(line => line.replace(/^## /, '').replaceAll('**', '').trim()).filter(Boolean);
 
-test('aplica cada linha do texto aprovado da Luciana literalmente', () => {
+test('preserva literalmente os textos da Luciana fora da abertura resumida por autorizacao', () => {
   for (const line of approved) assert.ok(text.includes(line), `Texto aprovado ausente: ${line}`);
 });
 
