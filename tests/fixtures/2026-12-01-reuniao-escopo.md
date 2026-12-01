@@ -1,4 +1,6 @@
-# Ajustes aprovados para a prévia — reunião 01/12/2026
+# Registro histórico — ajustes interpretados da reunião 01/12/2026
+
+> Correção posterior direta do Ademilton, autorizada em01/12às15h16: a cliente gostou das molduras circulares; a instrução de retirar os círculos abaixo foi interpretação errada e está superada. Também autorizados biografias centralizadas, textura no hero/imagem dissolvida, ajuste à altura/largura desktop e nova chamada empresarial menor. Referência vigente: `2026-12-01-correcao-adm.md` e início de DESIGN.md. Não reaplicar o item histórico divergente.
 
 Fonte da autorização: pedido formal r59f4d do Maestro, reunião G202612011343-reuniao-iniciada-as-2026-12-01, e transcrição Meet 01/12 13h13 BRT. Tom Projeta nessa reunião é Ademilton, não o agente Pro.Tom.
 
