@@ -5,6 +5,10 @@
   .institutional-hero h1 { margin: 0; text-align: left; font-size: clamp(36px, 3.35vw, 48px); line-height: 1.12; letter-spacing: -.045em; text-wrap: balance; }
   .institutional-hero .hero-composition { display: block; min-height: 0; margin-top: 25px; padding-bottom: 0; }
   .institutional-hero .hero-intro { padding-top: 0; max-width: none; margin: 0; text-align: left; }
+  .institutional-hero .hero-location { font-size: 13px; line-height: 1.5; color: var(--teal); }
+  .institutional-hero .hero-intro > p { font-size: 20px; line-height: 1.5; }
+  .institutional-hero .hero-intro > p + p { margin-top: 18px; }
+  .institutional-hero .hero-team-link { display: flex; width: fit-content; margin-top: 18px; }
   .institutional-hero .hero-intro > .button { margin-top: 20px; }
   .institutional-hero .hero-intro > p:first-child { font-size: 20px; line-height: 1.5; }
   .hero-landscape { margin: 0; width: 100%; overflow: hidden; min-height: 450px; }
@@ -17,6 +21,7 @@
     .hero-landscape { min-height: 0; }
     .hero-landscape img { height: clamp(220px, 42vw, 330px); object-position: center 58%; }
     .institutional-hero .hero-intro > p:first-child { font-size: 18px; }
+    .institutional-hero .hero-intro > p { font-size: 18px; }
     .institutional-hero .hero-bottom { margin-top: 16px; }
   }
   .institutional-about { background: linear-gradient(rgb(255 255 255 / .5), rgb(255 255 255 / .5)), url('/assets/img/bg-depoimentos.jpg') center / cover no-repeat; background-color: white; border-top: 24px solid var(--sand); }

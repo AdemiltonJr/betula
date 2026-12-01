@@ -1,4 +1,8 @@
-# Revisão vigente — 27/11/2026: visual anterior, textos atualizados
+# Ajuste vigente — 01/12/2026: apresentação inicial reunida
+
+Na mesma prévia de 27/11, a pedido do Ademilton com texto literal da Luciana: localização “Base em Campinas | Projetos em todo o Brasil”; retirado o rótulo isolado “Recrutamento & seleção” abaixo do logo, sem alterar o título principal. Os dois parágrafos institucionais ficam juntos sob esse título na abertura. O segundo foi movido de Quem somos, sem duplicação; a seção esvaziada foi consolidada na abertura, que conserva a âncora `#experiencia` do menu, e o link de equipe acompanha o texto. Sem redesign, cortes ou reescrita. Tipografia do segundo parágrafo igual à do primeiro, 20px desktop/18px móvel, sem reduzir para fazer caber. Identidade e demais seções preservadas. Fixture `tests/fixtures/2026-12-01-abertura-luciana.md`. Apenas prévia, não publicação oficial.
+
+# Referência preservada — 27/11/2026: visual anterior, textos atualizados
 
 O Ademilton escolheu retomar a apresentação de https://betula-seven.vercel.app (main8ce09f8), anterior às alternativas de18/11. Preservar hero em duas colunas com bosque, logo, paleta, fontes, retratos circulares na grade existente, etapas, clientes, depoimentos e contatos. Não importar composição orgânica, trilho de equipe, sticky de diferenciais nem sanfonas das alternativas.
 
