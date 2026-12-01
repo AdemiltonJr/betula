@@ -106,7 +106,7 @@
     .institutional-team .section-space { padding-block: 56px 72px; }
     .team-intro { margin-bottom: 48px; }
 
-    .hero-landscape { width: calc(100% + min(20px, 5vw)); }
+    .hero-landscape { width: calc(100% + min(20px, 5vw)); mask-image: linear-gradient(to bottom, transparent, black 22%); }
     .contact-audiences { grid-template-columns: 1fr; gap: 8px; }
     .contact-audiences a { font-size: 17px; }
   }

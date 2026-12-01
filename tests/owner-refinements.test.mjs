@@ -12,8 +12,10 @@ test('correcao do dono: retratos circulares e biografias centralizadas sem alter
 test('correcao do dono: textura no hero inteiro e imagem com transicao gradual',()=>{
  assert.match(css,/\.institutional-hero::before\s*\{[^}]*bg-depoimentos\.jpg/);
  assert.match(css,/\.hero-landscape\s*\{[^}]*mask-image:\s*linear-gradient/);
- for (const [, mask] of css.matchAll(/mask-image:\s*([^;]+);/g)) {
-   assert.equal((mask.match(/linear-gradient/g) ?? []).length, 1, 'Somente um degrade horizontal');
+ const desktopMasks = [...css.matchAll(/mask-image:\s*([^;]+);/g)].slice(0, 2);
+ assert.equal(desktopMasks.length, 2);
+ for (const [, mask] of desktopMasks) {
+   assert.equal((mask.match(/linear-gradient/g) ?? []).length, 1, 'Somente um degrade horizontal no desktop/tablet');
    assert.match(mask, /to right/);
    assert.doesNotMatch(mask, /to bottom|to top|black 92%, transparent/);
  }

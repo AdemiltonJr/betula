@@ -1,4 +1,8 @@
-# Estado vigente — logo fornecida vinculada, quatro itens implementados — 01/12/2026 às16h40
+# Ajuste vigente — hero apenas no celular — 01/12/2026 às17h03
+
+A pedido do Ademilton, em telas até600px a foto do hero não tem mais fade à esquerda: usa uma transição suave somente no topo (opaca a partir de22% da altura), sem fade inferior nem lateral. Mesmo arquivo, enquadramento, dimensões, textos e espaçamentos. Em601px/tablet e desktop, máscara horizontal anterior preservada. QA antes/depois em7larguras confirmou geometria idêntica de hero/foto/título/CTA/equipe/contato e texto inalterado;35testes passam. LogoQuintal/bioGeorgia/avaliações completas/pares da equipe permanecem concluídos. Só prévia; oficial intocado.
+
+# Histórico — logo fornecida vinculada, quatro itens implementados — 01/12/2026 às16h40
 
 O Ademilton informou que o Claude Code baixou a logo e forneceu `public/assets/img/cli-quintal-das-borboletas.png`. Arquivo conferido visualmente e ligado diretamente à entrada única Quintal das Borboletas na lista de clientes. PNG500×500 e bytes preservados, sem recorte, geração, filtro ou recoloração. Para leitura da marca quadrada, somente seu slot tem104px de altura no desktop e96px no móvel; demais logos mantêm dimensões, alinhadas verticalmente ao centro. Carrossel/pausa/teclado e cópia decorativa aria-hidden preservados. TesteTODO removido e referência atualizada para o nome EXATO fornecido;34/34PASS, semTODO ou skip. Bloqueio anterior encerrado, não pedir arquivo novamente.
 
