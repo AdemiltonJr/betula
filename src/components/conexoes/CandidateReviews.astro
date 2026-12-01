@@ -14,7 +14,7 @@ const groups = [
       <div class="review-tabs" role="tablist" aria-label="Escolher avaliações" hidden data-review-tabs>
         {groups.map((group, i) => <button type="button" role="tab" id={`tab-${group.id}`} aria-controls={`reviews-${group.id}`} aria-selected={i === 0 ? 'true' : 'false'} tabindex={i === 0 ? 0 : -1} data-review-tab={group.id}>{group.label}</button>)}
       </div>
-      <p class="review-source" data-review-source>{groups[0].source}</p>
+
       <div class="review-controls" hidden data-review-controls>
         <button type="button" data-review-prev aria-label="Avaliação anterior">←</button>
         <p data-review-status aria-live="polite" aria-atomic="true"></p>
@@ -91,7 +91,7 @@ const groups = [
   .review-tabs[hidden], [data-review-panel][hidden], .review-reading [hidden], .review-actions [hidden] { display: none; }
   .review-tabs button { padding: 10px 16px; border: 1px solid var(--teal); border-radius: 3px; background: transparent; color: var(--teal); font: inherit; }
   .review-tabs button[aria-selected="true"] { background: var(--teal); color: white; }
-  .reviews-intro .review-source { font-size: 14px; margin-top: 12px; }
+
   .review-controls button:disabled { opacity: .35; cursor: default; }
   .review-controls button:disabled:hover { background: transparent; color: var(--teal); }
   [data-enhanced] .review-fallback-title { display: none; }
@@ -103,7 +103,7 @@ const groups = [
   .review-actions button, .review-actions a { font: 14px/1.5 var(--body); color: var(--teal); }
   .review-actions button { background: none; border: 0; padding: 8px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
   .review-actions a { margin-left: auto; }
-  @media (max-width: 900px) { .review-tabs, .reviews-intro .review-source { grid-column: 2; } }
+  @media (max-width: 900px) { .review-tabs { grid-column: 2; } }
   @media (max-width: 600px) {
     [data-enhanced] .review-reading { height: auto; }
 
@@ -135,7 +135,7 @@ const groups = [
       status.textContent = `${positions[category] + 1} de ${count}`;
       prev.disabled = next.disabled = count < 2;
       prev.setAttribute('aria-controls', panel.id); next.setAttribute('aria-controls', panel.id);
-      section.querySelector<HTMLElement>('[data-review-source]')!.textContent = panel.dataset.source!;
+
     };
     tabs.forEach((tab, index) => {
       tab.addEventListener('click', () => { category = index; show(); });
