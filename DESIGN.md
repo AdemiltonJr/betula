@@ -1,4 +1,14 @@
-# Ajuste vigente — 01/12/2026: apresentação inicial reunida
+# Ajustes da reunião — 01/12/2026, prévia de conferência
+
+Fonte: recado formal r59f4d (Maestro), reunião G202612011343-reuniao-iniciada-as-2026-12-01; escopo em `tests/fixtures/2026-12-01-reuniao-escopo.md`. Refinamento sobre cf7ba1d, não redesign. Abertura literal e localização preservadas; textura original dos troncos reaproveitada suavemente atrás da apresentação consolidada. Diferenciais com medida mais ampla em duas colunas, títulos acima dos textos e quebra cuidada; parceria ocupa a última linha. Etapas apenas com títulos e resumos, sem aprofundamentos. Equipe mantém sete perfis e grade 2–3–2; Bianca passa à segunda linha com Georgia, Keila desce; retratos quadrados sem recorte circular, fonte de biografias 16px desktop. Nenhuma foto ou biografia inventada. Biografia atualizada de Georgia não localizada: a versão anterior permanece na prévia, pendente do material.
+
+Carrossel de clientes preservado. Depoimentos preservam fundo/degradê e exibem somente os trechos literais existentes, sem expansores ou caixa de rolagem; textos integrais permanecem nas fontes de dados e a validação final das avaliações continua pendente. FAQ adiado à primeira atualização e preservado em `DeferredFAQ.astro`, sem importação no lançamento. `Hiring.astro` também fica preservado, mas não renderizado. Canal de currículos mantido no rodapé; duplicação de públicos retirada do fechamento. Redação de CTAs conservada, apenas destinos apontam para o contato existente. Navegação acompanha a estrutura final. Só prévia; produção exige o fluxo de aprovação de publicação do dono.
+
+Conferência documental: arquivo exato do resumo não acessível diretamente neste ambiente. Em resposta rd648b ao pedido c4db00, o Maestro conferiu o resumo e metadados do mesmo ID: casa clientes, status aprovada, aprovação 01/12 às 13h50 BRT, executor José. Repassou o conteúdo operacional aprovado, compatível com este patch, e confirmou que textos antigos de “aguardando aprovação” no corpo não refletem o estado atual. A biografia nova continua ausente; a antiga não é apresentada como atualização. Avaliações finais também pendentes. Não confundir execução desta prévia com lançamento.
+
+---
+
+# Ajuste anterior — 01/12/2026: apresentação inicial reunida
 
 Na mesma prévia de 27/11, a pedido do Ademilton com texto literal da Luciana: localização “Base em Campinas | Projetos em todo o Brasil”; retirado o rótulo isolado “Recrutamento & seleção” abaixo do logo, sem alterar o título principal. Os dois parágrafos institucionais ficam juntos sob esse título na abertura. O segundo foi movido de Quem somos, sem duplicação; a seção esvaziada foi consolidada na abertura, que conserva a âncora `#experiencia` do menu, e o link de equipe acompanha o texto. Sem redesign, cortes ou reescrita. Tipografia do segundo parágrafo igual à do primeiro, 20px desktop/18px móvel, sem reduzir para fazer caber. Identidade e demais seções preservadas. Fixture `tests/fixtures/2026-12-01-abertura-luciana.md`. Apenas prévia, não publicação oficial.
 

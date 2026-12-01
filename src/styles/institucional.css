@@ -1,7 +1,7 @@
 /* Composition approved on 2026-09-16: familiar institutional structure. */
 @layer responsive {
   .hero-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: stretch; margin-top: 32px; }
-  .hero-copy { align-self: center; padding-block: 28px; min-width: 0; }
+  .hero-copy { align-self: center; padding-block: 28px; min-width: 0; background: linear-gradient(rgb(255 255 255 / .85), rgb(255 255 255 / .85)), url('/assets/img/bg-depoimentos.jpg') center / cover no-repeat; }
   .institutional-hero h1 { margin: 0; text-align: left; font-size: clamp(36px, 3.35vw, 48px); line-height: 1.12; letter-spacing: -.045em; text-wrap: balance; }
   .institutional-hero .hero-composition { display: block; min-height: 0; margin-top: 25px; padding-bottom: 0; }
   .institutional-hero .hero-intro { padding-top: 0; max-width: none; margin: 0; text-align: left; }
@@ -41,7 +41,12 @@
   .section-band { background: var(--sand); width: 100%; padding-block: 25px; }
   .section-band h2 { font-size: clamp(30px, 3.2vw, 44px); text-align: center; padding: 0; background: none; }
   .institutional-differences { padding: 0 0 75px; }
-  .institutional-differences ul.container { margin: 0 auto; padding: 40px 0 0; }
+  .institutional-differences ul.container { margin: 0 auto; padding: 44px 0 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 64px; }
+  .institutional-differences ul.container > li:last-child { grid-column: 1 / -1; max-width: 72ch; }
+  .institutional-differences h3 { text-wrap: balance; }
+  .institutional-differences li p { font-size: 18px; line-height: 1.65; text-wrap: pretty; }
+  .process-moment { min-height: 0; padding-bottom: 36px; }
+  @media (max-width: 700px) { .institutional-differences ul.container { grid-template-columns: 1fr; gap: 30px; } }
   .institutional-team .section-space { padding-block: 45px 80px; }
   .team-intro { max-width: 650px; text-align: center; margin: 0 auto 40px; color: var(--muted); font-weight: 500; }
   .team-intro p + p { margin-top: 18px; }

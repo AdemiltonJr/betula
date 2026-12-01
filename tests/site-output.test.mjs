@@ -24,8 +24,8 @@ test('publica apenas a lista revisada de clientes e preserva os relatos de candi
   assert.equal(new Set(candidateReviews.map(review => review.url)).size, 5);
   for (const review of candidateReviews) {
     assert.ok(html.includes(review.url));
+    assert.ok(text.includes(review.excerpt), `Trecho literal alterado ou omitido: ${review.name}`);
     for (const paragraph of review.paragraphs) {
-      assert.ok(text.includes(paragraph), `Fala alterada ou omitida: ${review.name}`);
       assert.equal(reviewSegments(paragraph).map(part => part.text).join(''), paragraph);
     }
     assert.ok(review.paragraphs.some(paragraph => paragraph.includes(review.excerpt)), `Trecho não literal: ${review.name}`);
@@ -68,16 +68,14 @@ test('imagens locais existem e possuem texto alternativo e dimensões', async ()
 test('processo completo é entregue sem depender do javascript', () => {
   assert.equal((html.match(/<article\b[^>]*data-process-step/g) ?? []).length, 4);
   for (const title of ['Compreensão', 'Busca', 'Avaliação', 'Acompanhamento']) assert.ok(html.includes(title));
-  assert.ok((html.match(/<details\b/g) ?? []).length >= 8);
+  assert.equal((html.match(/<details\b/g) ?? []).length, 0);
 });
 
-test('contato direto funciona sem javascript e seletor tem estado inicial definido', () => {
+test('contato direto funciona sem javascript e canais ficam preservados sem o seletor adiado', () => {
   assert.match(html, /https:\/\/wa\.me\/5519981389865\?text=/);
-  assert.match(html, /<noscript>/);
-  assert.equal((html.match(/<button\b[^>]*aria-pressed="true"/g) ?? []).length, 1);
-  assert.equal((html.match(/<button\b[^>]*aria-pressed="false"/g) ?? []).length, 2);
+  assert.doesNotMatch(html, /<section\b[^>]*data-hiring|id="job-role"/);
   assert.match(html, /aria-live="polite"/);
-  assert.match(html, /label for="job-role"/);
+
   assert.match(html, /mailto:curriculo@betularh.com.br/);
   assert.doesNotMatch(html, /\/api\/contact/);
 });
@@ -92,7 +90,7 @@ test('separa clientes e candidatos e mantém o relato empresarial literal', () =
   const text = html.replace(/<[^>]+>/g, '').replace(/&#39;|&#x27;/g, "'").replace(/&amp;/g, '&');
   for (const review of clientReviews) {
     assert.ok(text.includes(review.name));
-    for (const paragraph of review.paragraphs) assert.ok(text.includes(paragraph));
+    assert.ok(text.includes(review.excerpt));
     assert.ok(review.paragraphs.some(p => p.includes(review.excerpt)));
   }
 });

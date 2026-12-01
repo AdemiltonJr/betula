@@ -23,5 +23,5 @@ test('depoimentos permanecem UTF-8, sem mojibake ou caracteres de substituição
   assert.match(html.slice(0, 1024), /<meta charset="UTF-8">/);
   const section = html.split('id="depoimentos"')[1].split('</section>')[0];
   assert.doesNotMatch(section, /Ã[§£©ª¡³´µº­]|Â[ ªº]|â€|\uFFFD/);
-  for (const word of ['Bétula', 'Seleção', 'avaliação', 'organização', 'experiência', 'conexões']) assert.ok(section.includes(word), word);
+  for (const word of ['Bétula', 'Seleção', 'organização', 'experiência', 'conexões']) assert.ok(section.includes(word), word);
 });

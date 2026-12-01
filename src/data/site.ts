@@ -49,9 +49,9 @@ export function whatsappHref(phone: string = contacts.primary.phone, message = w
 }
 
 export const navigation = [
-  { href: '#experiencia', label: 'Quem somos' },
-  { href: '#como-fazemos', label: 'Como fazemos' },
-  { href: '#diferenciais', label: 'Diferenciais' },
+  { href: '#experiencia', label: 'Apresentação' },
+  { href: '#como-fazemos', label: 'Diferenciais' },
+  { href: '#processo', label: 'Etapas' },
   { href: '#equipe', label: 'Equipe' },
   { href: '#clientes', label: 'Clientes' },
   { href: '#contato', label: 'Contato' },
@@ -166,6 +166,12 @@ export const team = [
     bio: 'Administradora com experiência nas áreas de Treinamento e Desenvolvimento e Recrutamento e Seleção. Especialista em processos seletivos.',
   },
   {
+    image: 'team-bianca-mendes.jpg',
+    name: 'Bianca Mendes',
+    role: '',
+    bio: 'Psicóloga com experiência em Recursos Humanos, em empresas e consultorias, com atuação em Recrutamento e Seleção para diferentes níveis e áreas. Especialista na condução de processos seletivos, Hunting, entrevistas por competências e avaliações técnicas e comportamentais.',
+  },
+  {
     image: 'team-keila-oficial.jpg',
     name: 'Keila Assis',
     role: 'Avaliação psicológica',
@@ -176,12 +182,6 @@ export const team = [
     name: 'Jullyana Oliveira',
     role: '',
     bio: 'Administradora com experiência nas rotinas de Departamento Pessoal e Recursos Humanos, com atuação no atendimento a clientes. Responsável pela experiência dos candidatos ao longo dos processos seletivos e pela interação próxima e eficaz com eles.',
-  },
-  {
-    image: 'team-bianca-mendes.jpg',
-    name: 'Bianca Mendes',
-    role: '',
-    bio: 'Psicóloga com experiência em Recursos Humanos, em empresas e consultorias, com atuação em Recrutamento e Seleção para diferentes níveis e áreas. Especialista na condução de processos seletivos, Hunting, entrevistas por competências e avaliações técnicas e comportamentais.',
   },
 ] as const;
 

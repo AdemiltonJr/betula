@@ -1,0 +1,12 @@
+---
+// Adiado na reunião de 01/12/2026 para a primeira atualização após o lançamento.
+// Não importar na página de lançamento. Respostas ainda sujeitas à validação da cliente.
+import { organization } from '../../data/site';
+const questions = [
+  ['Como começamos um processo seletivo?', 'O primeiro passo é uma conversa sobre o momento da empresa, a posição e as expectativas. A partir desse entendimento, alinhamos o perfil e a condução da busca.'],
+  ['Ainda não defini o perfil da vaga. Posso conversar com vocês?', 'Sim. Podemos começar pela necessidade do negócio e ajudar a esclarecer as responsabilidades, a experiência e as características importantes para a posição.'],
+  ['Como funciona a avaliação dos profissionais?', 'O processo considera trajetória, experiência, motivações e aspectos comportamentais. Quando necessário, inclui provas técnicas e testes. A empresa recebe informações e pareceres para apoiar a decisão.'],
+  ['Sou candidato. Como envio meu currículo?', 'O contato para currículos é diferente do atendimento às empresas. Envie seu currículo para o email indicado abaixo.'],
+];
+---
+<section class="faq-section section-space" aria-labelledby="faq-title"><div class="faq-heading"><h2 id="faq-title">Dúvidas sobre<br />recrutamento e seleção.</h2><p>Informações para empresas e candidatos.</p></div><div class="faq-list">{questions.map(([question, answer], index) => <details class="faq-item"><summary>{question}<span aria-hidden="true">+</span></summary><div><p>{answer}</p>{index === 3 && <a class="text-link" href={`mailto:${organization.curriculumEmail}`}>{organization.curriculumEmail}</a>}</div></details>)}</div></section>

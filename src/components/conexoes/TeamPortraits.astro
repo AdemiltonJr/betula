@@ -14,9 +14,9 @@ const { people } = Astro.props;
 <style>
   .team-portraits { display: flex; flex-wrap: wrap; justify-content: center; gap: 40px 32px; max-width: 1080px; margin-inline: auto; }
   .team-profile { min-width: 0; flex: 0 1 calc((100% - 64px) / 3); }
-  .team-profile img { width: min(100%, 220px); aspect-ratio: 1; object-fit: cover; border-radius: 50%; margin: 0 auto 20px; }
+  .team-profile img { width: min(100%, 220px); aspect-ratio: 1; object-fit: cover; border-radius: 0; margin: 0 auto 20px; }
   .team-profile h3 { font-size: 20px; line-height: 1.3; margin-bottom: 10px; font-weight: 600; text-align: center; }
-  .team-profile p { font-size: 15px; line-height: 1.55; color: var(--muted); }
+  .team-profile p { font-size: 16px; line-height: 1.6; color: var(--muted); max-width: 38ch; margin-inline: auto; text-wrap: pretty; }
   @media (min-width: 1024px) {
     .team-portraits { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
     .team-profile { grid-column: span 2; }
