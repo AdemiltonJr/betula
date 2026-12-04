@@ -16,5 +16,5 @@ test('hero mantém redação real com quebra explícita depois de profissionais'
 test('composição editorial não restaura grade de cinco colunas, células ou sanfonas',()=>{
  assert.match(source,/grid-template-columns: repeat\(2, minmax\(0, 1fr\)\)/);
  assert.doesNotMatch(source,/subgrid|repeat\(5|border-left|border-bottom|<details|<button/);
- assert.match(source,/\.quad-intro \{ padding-block: 64px/);
+ assert.match(source,/\.quad-intro \{[^}]*padding-block: 64px/);
 });

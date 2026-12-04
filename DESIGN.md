@@ -1,4 +1,8 @@
-# Direção vigente — abertura editorial — 04/12/2026
+# Refinamento vigente — emblema original — 04/12/2026
+
+Hero aprovado: intocável nesta rodada. Cinco blocos diferenciais preservados exatamente, inclusive geometria e deslocamento do último. Somente abertura verde: emblema círculo/árvore SEM escrita, recorte autorizado de logo-cream.png em (549,0,1383,834), pixels RGBA originais preservados em emblema-cream-original.png, 834×834. Escala440px desktop/300px móvel, recorte de composição apenas via overflow da abertura, máscara radial elíptica suave no próprio símbolo (não overlay sobre texto). Slot mantém altura anterior para preservar posição absoluta dos diferenciais e demais seções. Texto, paleta e fontes intactos. Apenas prévia na branch atual, revisão independente pelo pai pendente.
+
+# Histórico — abertura editorial — 04/12/2026
 
 Pedido posterior supera as cinco colunas (rejeitadas) e o esboço aberto anterior. Apenas hero (quebra literal após profissionais, sem adicionar vírgula inexistente no original) e seção Como trabalhamos / nossos diferenciais. Abertura verde mais alta com logo original logo-cream.png, sem recoloração, título e introdução associados à marca. Cinco blocos integrais abertos: duas colunas amplas de leitura, último bloco deslocado para dentro, títulos sempre acima do texto e separadores curtos sem células, caixas, ilustrações ou sanfonas. No móvel, marca seguida de introdução e blocos em fluxo natural. Fontes/paleta originais; corpo18px, introdução19px desktop/18px móvel. Não se exige mais caber toda a seção numa única tela; altura deriva do conteúdo, sem faixas gigantes por diferencial. Demais áreas aprovadas preservadas por diff e comparação real de conteúdo/geometria. Branch jose/betula-abertura-editorial-20261204 sobre0701135, apenas prévia; revisão independente pelo pai pendente, não aprovação nem produção.
 
