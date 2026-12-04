@@ -24,7 +24,7 @@ const differences = [
 <style>
   .differences-quad { position: relative; overflow: hidden; isolation: isolate; background: var(--teal); color: var(--paper); padding-block: clamp(72px, 8vw, 120px); }
   .editorial-logo { position: absolute; z-index: -1; width: clamp(520px, 46vw, 720px); height: auto; left: -12%; bottom: -18%; opacity: .14; pointer-events: none; }
-  .diff-layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(48px, 7vw, 120px); align-items: start; }
+  .diff-layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(48px, 6vw, 96px); align-items: start; max-width: 1120px; margin-inline: auto; }
   .quad-intro { position: sticky; top: 132px; padding-block: 0; background: none; color: inherit; }
   .quad-intro h2 { margin: 0; padding: 0; background: none; color: inherit; text-wrap: balance; }
   .quad-intro p { margin: 28px 0 0; color: rgb(255 255 255 / .86); font: 400 19px/1.6 var(--body); text-wrap: pretty; max-width: 34ch; }

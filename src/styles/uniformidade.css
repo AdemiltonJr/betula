@@ -131,3 +131,14 @@
   #equipe .team-profile h3 { font-size: 19px; margin-bottom: 6px; }
   #equipe .team-profile p { font-size: 15px; line-height: 1.5; max-width: 36ch; text-wrap: pretty; }
 }
+
+/* Diferenciais e etapas mais centralizados (pedido do dono, 04/12): mesma largura de 1120px, alinhados entre si. */
+@media (min-width: 901px) {
+  #processo { max-width: 1120px; margin-inline: auto; gap: clamp(48px, 6vw, 96px); }
+}
+
+/* Bloco que ganhou quebra de frase: o equilíbrio de linhas dá lugar ao "sem palavra sozinha no fim". */
+#como-fazemos p:has(br.quebra-frase),
+#processo p:has(br.quebra-frase),
+#equipe p:has(br.quebra-frase),
+#depoimentos p:has(br.quebra-frase) { text-wrap: pretty; }
