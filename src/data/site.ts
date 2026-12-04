@@ -170,7 +170,7 @@ export const team = [
     image: 'team-bianca-mendes.jpg',
     name: 'Bianca Mendes',
     role: '',
-    bio: 'Psicóloga com experiência em Recursos Humanos, em empresas e consultorias, com atuação em Recrutamento e Seleção para diferentes níveis e áreas. Especialista na condução de processos seletivos, Hunting, entrevistas por competências e avaliações técnicas e comportamentais.',
+    bio: 'Psicóloga com experiência em Recursos Humanos, em empresas e consultorias, com atuação em Recrutamento e Seleção. Especialista na condução de processos seletivos, Hunting, entrevistas por competências e avaliações técnicas e comportamentais.',
   },
   {
     image: 'team-keila-oficial.jpg',
@@ -182,7 +182,7 @@ export const team = [
     image: 'team-jullyana.jpg',
     name: 'Jullyana Oliveira',
     role: '',
-    bio: 'Administradora com experiência nas rotinas de Departamento Pessoal e Recursos Humanos, com atuação no atendimento a clientes. Responsável pela experiência dos candidatos ao longo dos processos seletivos e pela interação próxima e eficaz com eles.',
+    bio: 'Administradora com experiência nas rotinas de Departamento Pessoal e Recursos Humanos, com atuação no atendimento a cliente ao longo dos processos seletivos e pela interação próxima e eficaz com eles.',
   },
 ] as const;
 

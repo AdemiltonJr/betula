@@ -20,5 +20,5 @@ test('Jullyana aparece com foto, nome completo e biografia autorizada',()=>{
   assert.ok(jullyana);
   assert.match(jullyana,/src="\/assets\/img\/team-jullyana\.jpg"/);
   assert.match(jullyana,/<p\b/);
-  assert.match(jullyana,/Responsável pela experiência dos candidatos/);
+  assert.match(jullyana,/atendimento a cliente ao longo dos processos seletivos/); // texto da Luciana em 04/12
 });
