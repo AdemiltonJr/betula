@@ -9,7 +9,7 @@ import CompactDifferences from './CompactDifferences.astro';
 <CompactDifferences />
 
 <section class="process section-space" id="processo" aria-labelledby="process-title" data-process-story>
-  <div class="process-intro"><h2 id="process-title">Etapas do<br /><span>processo seletivo.</span></h2><p>Do alinhamento da vaga ao acompanhamento do profissional admitido.</p></div>
+  <div class="process-intro"><h2 id="process-title">Etapas do<br /> <span>processo seletivo.</span></h2><p>Do alinhamento da vaga ao acompanhamento do profissional admitido.</p></div>
   <div class="process-branches">
     {processMoments.map((moment, index) => <article class="process-moment reveal" data-process-step data-step={index}><span class="branch-node" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><div><h3>{moment.title}</h3><p>{moment.summary}</p></div></article>)}
   </div>

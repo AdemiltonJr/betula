@@ -102,5 +102,32 @@
 #equipe .section-band { padding-top: calc(var(--u-space) * 0.8); }
 @media (max-width: 1360px) { #equipe { margin-inline: var(--gutter); } }
 
-/* Correção: no celular a quebra do título era escondida e colava "doprocesso". */
-#processo .process-intro h2 br { display: inline; }
+/* ===== Quebras de linha (04/12, terceira rodada) ===== */
+
+/* "Etapas do processo seletivo": sem quebra fixa; o navegador equilibra as linhas (havia espaço novo no HTML). */
+#processo .process-intro h2 br { display: none; }
+
+/* Blocos curtos (2 a 5 linhas): linhas do mesmo comprimento, sem "da vaga." sozinho no fim. */
+#como-fazemos li p,
+#processo .process-moment p,
+#equipe .team-intro p,
+#equipe h3 + p,
+#contato p { text-wrap: balance; }
+
+/* Blocos mais longos: o navegador evita deixar uma palavra sozinha na última linha. */
+#depoimentos blockquote p,
+#depoimentos .reviews-intro > p { text-wrap: pretty; }
+
+@media (max-width: 700px) {
+  /* Topo no celular: a quebra fixa do computador deixava "a profissionais" sozinho numa linha. */
+  #experiencia p br { display: none; }
+  #experiencia p { text-wrap: balance; }
+}
+
+/* ===== Equipe no celular: fotos e textos menores (pedido do dono, 04/12) ===== */
+@media (max-width: 600px) {
+  #equipe .team-portraits { gap: 40px; }
+  #equipe .team-profile img { width: 136px; margin-bottom: 14px; }
+  #equipe .team-profile h3 { font-size: 19px; margin-bottom: 6px; }
+  #equipe .team-profile p { font-size: 15px; line-height: 1.5; max-width: 36ch; text-wrap: pretty; }
+}
