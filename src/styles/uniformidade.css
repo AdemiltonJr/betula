@@ -1,0 +1,64 @@
+/*
+  Camada de uniformidade — 04/12/2026 (auditoria Claude Code a pedido do Ademilton).
+  Uma única escala para a página inteira. Não muda texto, ordem, fotos, cores de marca nem o hero aprovado.
+  Fica fora de @layer e usa os ids das seções para vencer as camadas anteriores e os estilos dos componentes.
+  Desfazer: remover o import em src/layouts/Base.astro.
+
+  Escala:
+    H1 (hero, intocado) 44 / 32
+    H2 de seção        38 / 28  peso 450, tracking -0.03em
+    H3 de item         24 / 21  peso 600, tracking -0.02em
+    Texto corrido      18 / 17  linha 1.6, uma cor
+    Apoio (bios)       16       mesma cor do texto corrido
+    Respiro de seção   clamp(64px, 7vw, 104px)
+*/
+:root {
+  --u-h2: clamp(28px, 1.6vw + 15px, 38px);
+  --u-h3: clamp(21px, 0.4vw + 18px, 24px);
+  --u-body: clamp(17px, 0.15vw + 16px, 18px);
+  --u-text: #33403d;
+  --u-space: clamp(64px, 7vw, 104px);
+}
+
+/* Títulos de seção: mesmo tamanho, peso e espaçamento entre letras em todas. */
+#como-fazemos h2,
+#processo h2,
+#equipe h2,
+#clientes h2,
+#depoimentos h2,
+#contato h2 {
+  font-size: var(--u-h2);
+  font-weight: 450;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+/* Títulos de item: diferenciais e etapas no mesmo padrão; nomes da equipe um passo abaixo. */
+#como-fazemos h3,
+#processo h3 {
+  font-size: var(--u-h3);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+#equipe h3 { font-size: 21px; font-weight: 600; letter-spacing: -0.015em; }
+
+/* Texto corrido: um tamanho e uma cor (antes 16–20px em três tons). */
+#como-fazemos li p,
+#processo p,
+#equipe .team-intro p,
+#depoimentos .reviews-intro > p {
+  font-size: var(--u-body);
+  line-height: 1.6;
+  color: var(--u-text);
+}
+#equipe .team-intro p { font-weight: 400; }
+#equipe h3 + p { color: var(--u-text); }
+
+/* Respiro entre seções: o mesmo ritmo do começo ao fim. */
+#processo.section-space { padding-block: var(--u-space); }
+#contato.section-space { padding-block: var(--u-space); }
+#clientes.section-space { padding-block: calc(var(--u-space) * 0.6); }
+#como-fazemos { padding-bottom: var(--u-space); }
+#equipe .section-space { padding-block: calc(var(--u-space) * 0.7) var(--u-space); }

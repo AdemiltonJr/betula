@@ -1,3 +1,7 @@
+# Uniformidade — 04/12/2026 (Claude Code, a pedido do Ademilton)
+
+Auditoria apontou 6 tamanhos de título de seção (34/58/44/21/50/40 px; três maiores que o H1 do hero), tracking até -0.055em (abaixo do piso -0.04em), H3 em 4 padrões, texto corrido em 16–20 px e 3 tons, respiro de seção de 32 a 128 px. Causa: quatro camadas de CSS sobrepostas sem escala comum. Correção numa camada única `src/styles/uniformidade.css` (importada por último em Base.astro): H2 38/28, H3 24/21 (nomes da equipe 21), texto 18/17 em #33403d, respiro clamp(64px,7vw,104px). Hero, textos, ordem, fotos e cores de marca intocados. Branch `claude/betula-uniformidade-20261204` sobre a do José; só prévia. Desfazer: remover o import.
+
 # Refinamento vigente — emblema original — 04/12/2026
 
 Hero aprovado: intocável nesta rodada. Cinco blocos diferenciais preservados exatamente, inclusive geometria e deslocamento do último. Somente abertura verde: emblema círculo/árvore SEM escrita, recorte autorizado de logo-cream.png em (549,0,1383,834), pixels RGBA originais preservados em emblema-cream-original.png, 834×834. Escala440px desktop/300px móvel, recorte de composição apenas via overflow da abertura, máscara radial elíptica suave no próprio símbolo (não overlay sobre texto). Slot mantém altura anterior para preservar posição absoluta dos diferenciais e demais seções. Texto, paleta e fontes intactos. Apenas prévia na branch atual, revisão independente pelo pai pendente.
