@@ -154,3 +154,8 @@
   }
   .institutional-footer .footer-bottom-line { max-width: 1000px; }
 }
+
+/* Rodapé: a linha acima do "© 2026" vai de ponta a ponta da tela; o texto continua alinhado às colunas. */
+.institutional-footer { overflow: hidden; }
+.institutional-footer .footer-bottom-line { position: relative; border-top: 0; }
+.institutional-footer .footer-bottom-line::before { content: ''; position: absolute; top: 0; left: 50%; width: 100vw; transform: translateX(-50%); border-top: 1px solid rgb(255 255 255 / .25); }
