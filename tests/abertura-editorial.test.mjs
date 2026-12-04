@@ -14,7 +14,7 @@ test('hero mantém redação real com quebra explícita depois de profissionais'
  assert.match(html,/Desde 2012, conectamos empresas a profissionais<br[^>]*> alinhados à sua cultura e às necessidades de cada posição\./);
 });
 test('composição editorial não restaura grade de cinco colunas, células ou sanfonas',()=>{
- assert.match(source,/grid-template-columns: repeat\(2, minmax\(0, 1fr\)\)/);
- assert.doesNotMatch(source,/subgrid|repeat\(5|border-left|border-bottom|<details|<button/);
- assert.match(source,/\.quad-intro \{[^}]*padding-block: 64px/);
+ // Versão refinada 04/12 (claude/betula-refinada): lista editorial com linhas finas no lugar das 2 colunas.
+ assert.doesNotMatch(source,/subgrid|repeat\(5|border-left|<details|<button/);
+ assert.match(source,/\.difference-columns > li \{[^}]*border-bottom: 1px/);
 });

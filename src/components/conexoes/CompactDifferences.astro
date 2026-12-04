@@ -1,4 +1,6 @@
 ---
+// Versão refinada (Claude Code, 04/12/2026): seção inteira em verde, introdução fixa à esquerda e os
+// cinco diferenciais em lista editorial à direita, separados por linhas finas. Textos literais preservados.
 const differences = [
   { title: 'Atendimento personalizado', text: 'Compreendemos as particularidades de cada empresa, considerando a cultura organizacional, o perfil da vaga e as expectativas da contratação.' },
   { title: 'Versatilidade na atuação', text: 'Atendemos empresas de diferentes portes e segmentos, conduzindo processos seletivos para posições operacionais, administrativas, técnicas, especializadas, gerenciais, executivas e de diretoria.' },
@@ -8,50 +10,40 @@ const differences = [
 ];
 ---
 <section class="differences-quad" id="como-fazemos" aria-labelledby="values-title">
-  <header class="quad-intro">
-    <div class="container editorial-opening">
-      <div class="editorial-emblem" aria-hidden="true"><img class="editorial-logo" src="/assets/img/emblema-cream-original.png" alt="" width="834" height="834" loading="lazy" /></div>
-      <div class="editorial-introduction">
+  <img class="editorial-logo" src="/assets/img/emblema-cream-original.png" alt="" width="834" height="834" loading="lazy" aria-hidden="true" />
+  <div class="container diff-layout">
+    <header class="quad-intro">
       <h2 id="values-title">Como trabalhamos e nossos diferenciais</h2>
       <p><span class="intro-premise">Cada empresa tem necessidades específicas de contratação.</span> <span class="intro-method">Por isso, estruturamos nossos processos de Recrutamento e Seleção de acordo com cada demanda, considerando o contexto da organização, o perfil da posição e a dinâmica do mercado.</span></p>
-    </div>
-    </div>
-  </header>
-  <div class="container quad-body">
+    </header>
     <ul class="difference-columns" id="diferenciais">
       {differences.map(item => <li data-difference-column><h3>{item.title}</h3><p>{item.text}</p></li>)}
     </ul>
   </div>
 </section>
 <style>
-  .differences-quad { background: var(--paper); }
-  .quad-intro { position: relative; overflow: hidden; isolation: isolate; padding-block: 64px; background: var(--teal); color: var(--paper); }
-  .editorial-opening { display: grid; grid-template-columns: minmax(180px, .7fr) minmax(0, 1.3fr); gap: clamp(48px, 8vw, 112px); align-items: center; }
-  .editorial-emblem { position: relative; height: 215.82734px; }
-  .editorial-logo { position: absolute; display: block; width: clamp(600px, 55vw, 790px); max-width: none; height: auto; left: 50%; top: 50%; transform: translate(-54%, -50%); opacity: .32; mask-image: radial-gradient(ellipse at 27% 40%, rgb(0 0 0 / .92) 5%, rgb(0 0 0 / .6) 32%, rgb(0 0 0 / .18) 61%, transparent 85%); }
-  .editorial-introduction { position: relative; max-width: 680px; }
-  .quad-intro h2 { margin: 0; padding: 0; background: none; color: inherit; font: 500 clamp(28px, 2.5vw, 34px)/1.15 var(--title); letter-spacing: -.025em; text-wrap: balance; }
-  .quad-intro p { margin: 24px 0 0; color: inherit; font: 400 19px/1.6 var(--body); text-wrap: pretty; }
-  .intro-premise, .intro-method { display: block; text-wrap: pretty; }
-  .intro-method { margin-top: .35em; }
-  .quad-body { padding-block: 64px 80px; }
-  .difference-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(48px, 8vw, 112px); row-gap: 48px; margin: 0; padding: 0; list-style: none; }
-  .difference-columns > li { min-width: 0; max-width: 58ch; }
-  .difference-columns > li:last-child { grid-column: 1 / -1; max-width: 70ch; margin-left: 24%; }
-  .difference-columns h3 { margin: 0; padding: 0; background: none; color: var(--teal); font: 600 24px/1.25 var(--title); letter-spacing: -.02em; text-wrap: balance; }
-  .difference-columns h3::before { content: ''; display: block; width: 48px; height: 1px; background: var(--teal); margin-bottom: 20px; }
-  .difference-columns p { margin: 16px 0 0; padding: 0; color: var(--ink); font: 400 18px/1.6 var(--body); text-wrap: pretty; }
-  @media (max-width: 700px) {
-    .quad-intro { padding-block: 48px; }
-    .editorial-opening { grid-template-columns: minmax(0, 1fr); gap: 36px; }
-    .editorial-emblem { height: 143.88489px; }
-    .editorial-logo { width: 490px; left: 50%; top: -176px; transform: translateX(-50%); opacity: .28; mask-image: radial-gradient(ellipse at 42% 20%, rgb(0 0 0 / .9) 4%, rgb(0 0 0 / .55) 34%, rgb(0 0 0 / .12) 65%, transparent 87%); }
-    .quad-intro p { font-size: 18px; line-height: 1.55; margin-top: 20px; }
-    .quad-body { padding-block: 40px 56px; }
-    .difference-columns { grid-template-columns: minmax(0, 1fr); gap: 36px; }
-    .difference-columns > li:last-child { margin-left: 0; }
-    .difference-columns h3 { font-size: 22px; }
-    .difference-columns h3::before { margin-bottom: 16px; }
-    .difference-columns p { line-height: 1.55; margin-top: 12px; }
+  .differences-quad { position: relative; overflow: hidden; isolation: isolate; background: var(--teal); color: var(--paper); padding-block: clamp(72px, 8vw, 120px); }
+  .editorial-logo { position: absolute; z-index: -1; width: clamp(520px, 46vw, 720px); height: auto; left: -12%; bottom: -18%; opacity: .14; pointer-events: none; }
+  .diff-layout { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(48px, 7vw, 120px); align-items: start; }
+  .quad-intro { position: sticky; top: 132px; padding-block: 0; background: none; color: inherit; }
+  .quad-intro h2 { margin: 0; padding: 0; background: none; color: inherit; text-wrap: balance; }
+  .quad-intro p { margin: 28px 0 0; color: rgb(255 255 255 / .86); font: 400 19px/1.6 var(--body); text-wrap: pretty; max-width: 34ch; }
+  .intro-premise, .intro-method { display: block; }
+  .intro-premise { color: #fff; }
+  .intro-method { margin-top: .6em; }
+  .difference-columns { margin: 0; padding: 0; list-style: none; border-top: 1px solid rgb(255 255 255 / .22); }
+  .difference-columns > li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding-block: 30px 32px; border-bottom: 1px solid rgb(255 255 255 / .22); }
+  .difference-columns h3 { margin: 0; padding: 0; background: none; color: #f8d6c4; font: 600 24px/1.25 var(--title); letter-spacing: -.02em; text-wrap: balance; }
+  .difference-columns p { margin: 0; padding: 0; color: rgb(255 255 255 / .9); font: 400 18px/1.6 var(--body); text-wrap: pretty; max-width: 60ch; }
+  @media (max-width: 900px) {
+    .diff-layout { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    .quad-intro { position: static; }
+    .quad-intro p { max-width: none; font-size: 18px; }
+    .editorial-logo { width: 420px; left: auto; right: -160px; bottom: auto; top: -120px; opacity: .12; }
+  }
+  @media (max-width: 600px) {
+    .difference-columns > li { padding-block: 24px 26px; }
+    .difference-columns h3 { font-size: 21px; }
+    .difference-columns p { font-size: 17px; line-height: 1.55; }
   }
 </style>

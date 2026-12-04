@@ -1,3 +1,7 @@
+# Versão refinada — 04/12/2026 (Claude Code, segunda rodada, branch claude/betula-refinada-20261204)
+
+Sobre a uniformidade. Diferenciais: seção inteira em verde, introdução fixa à esquerda (sticky), cinco blocos em lista editorial à direita com linhas finas, títulos em pêssego e texto creme; emblema original como marca d'água grande (opacidade .14). Etapas no mesmo desenho (intro fixa 5/12, passos 7/12, mais compactas). Equipe sem a faixa pêssego isolada: título no padrão dos demais, linha fina de separação, legenda e link centralizados em 17px. Depoimentos e fechamento sem as barras pêssego de 24px. Correção do "Etapas doprocesso" no celular. Textos literais, ordem, fotos e hero intocados. Teste abertura-editorial atualizado para o novo contrato (sem 5 colunas/sanfonas/botões; linhas finas permitidas). Só prévia.
+
 # Uniformidade — 04/12/2026 (Claude Code, a pedido do Ademilton)
 
 Auditoria apontou 6 tamanhos de título de seção (34/58/44/21/50/40 px; três maiores que o H1 do hero), tracking até -0.055em (abaixo do piso -0.04em), H3 em 4 padrões, texto corrido em 16–20 px e 3 tons, respiro de seção de 32 a 128 px. Causa: quatro camadas de CSS sobrepostas sem escala comum. Correção numa camada única `src/styles/uniformidade.css` (importada por último em Base.astro): H2 38/28, H3 24/21 (nomes da equipe 21), texto 18/17 em #33403d, respiro clamp(64px,7vw,104px). Hero, textos, ordem, fotos e cores de marca intocados. Branch `claude/betula-uniformidade-20261204` sobre a do José; só prévia. Desfazer: remover o import.

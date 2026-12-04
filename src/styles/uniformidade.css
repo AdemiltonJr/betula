@@ -45,7 +45,6 @@
 #equipe h3 { font-size: 21px; font-weight: 600; letter-spacing: -0.015em; }
 
 /* Texto corrido: um tamanho e uma cor (antes 16–20px em três tons). */
-#como-fazemos li p,
 #processo p,
 #equipe .team-intro p,
 #depoimentos .reviews-intro > p {
@@ -60,5 +59,48 @@
 #processo.section-space { padding-block: var(--u-space); }
 #contato.section-space { padding-block: var(--u-space); }
 #clientes.section-space { padding-block: calc(var(--u-space) * 0.6); }
-#como-fazemos { padding-bottom: var(--u-space); }
 #equipe .section-space { padding-block: calc(var(--u-space) * 0.7) var(--u-space); }
+
+/* ===== Versão refinada (04/12, segunda rodada) ===== */
+
+/* Diferenciais: o H2 em creme sobre o verde (o componente cuida do resto). */
+#como-fazemos h2 { color: #fff; }
+
+/* Etapas: mesmo desenho dos diferenciais — intro fixa à esquerda, itens compactos à direita. */
+#processo { border-top: 0; gap: clamp(48px, 7vw, 120px); grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+#processo .process-intro { top: 132px; }
+#processo .process-intro > p { max-width: 34ch; }
+#processo .process-moment { min-height: 0; padding: 24px 0 40px; }
+
+/* Equipe: título no mesmo padrão dos outros (sem faixa pêssego isolada). */
+#equipe .section-band { background: none; padding-block: var(--u-space) 0; }
+#equipe .section-band h2 { color: var(--teal); }
+#equipe .section-space { padding-top: 28px; }
+#equipe .team-intro { margin-bottom: 72px; }
+#equipe .team-caption { width: auto; justify-content: center; gap: 28px; padding-top: 56px; font-size: 17px; }
+#equipe .team-caption > span { color: var(--u-text); font-size: 17px; max-width: none; }
+#equipe .team-caption .text-link { font-size: 17px; }
+
+/* Depoimentos e fechamento: sem as barras pêssego de 24px; a cor fica no fundo, não em listras. */
+#depoimentos.reviews-section { border-top: 0; }
+#contato.closing { border-top: 0; }
+
+/* Clientes: separado da equipe por uma linha fina, como as etapas. */
+#clientes { border-top: 1px solid var(--line); }
+
+@media (max-width: 900px) {
+  #processo { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  #processo .process-intro { position: static; }
+}
+@media (max-width: 600px) {
+  #equipe .team-caption { flex-direction: column; align-items: center; gap: 14px; padding-top: 40px; }
+  #equipe .team-intro { margin-bottom: 48px; }
+}
+
+/* Equipe: linha fina de separação no lugar do vão duplo depois das etapas. */
+#equipe { border-top: 1px solid var(--line); max-width: var(--container); margin-inline: auto; }
+#equipe .section-band { padding-top: calc(var(--u-space) * 0.8); }
+@media (max-width: 1360px) { #equipe { margin-inline: var(--gutter); } }
+
+/* Correção: no celular a quebra do título era escondida e colava "doprocesso". */
+#processo .process-intro h2 br { display: inline; }
