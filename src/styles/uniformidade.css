@@ -142,3 +142,15 @@
 #processo p:has(br.quebra-frase),
 #equipe p:has(br.quebra-frase),
 #depoimentos p:has(br.quebra-frase) { text-wrap: pretty; }
+
+/* Rodapé mais concentrado no centro (pedido do dono, 04/12): colunas no tamanho do conteúdo,
+   espaço entre elas menor e margens laterais maiores. A linha de baixo acompanha a mesma largura. */
+@media (min-width: 1101px) {
+  .institutional-footer .footer-contact-grid {
+    grid-template-columns: 200px auto auto auto;
+    justify-content: space-between;
+    column-gap: 48px;
+    max-width: 1000px;
+  }
+  .institutional-footer .footer-bottom-line { max-width: 1000px; }
+}
